@@ -1,3 +1,6 @@
 PORT=5000
 DB_USER=dog_care
 DB_PASS=TpfAl5iGE2hBnvfw
+GEMINI_API_KEY=AIzaSyCtp19hOnAqz-YrMnGdVPUJSe8kbfmycN8
+GEMINI_MODEL=gemini-1.5-flash
+DOCTOR_EMAIL=dr.karim@pawfect.local

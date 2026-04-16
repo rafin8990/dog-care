@@ -7,6 +7,9 @@
     "start": "nodemon index.js",
     "dev": "nodemon index.js",
     "seed:admin": "node seed-admin.js",
+    "seed:catalog": "node seed-catalog.js",
+    "promote:doctor": "node promote-doctor.js",
+    "seed:doctors": "node seed-doctors.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -14,10 +17,12 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "@google/generative-ai": "^0.24.1",
     "cors": "^2.8.6",
     "dotenv": "^17.4.1",
     "express": "^5.2.1",
     "jsonwebtoken": "^9.0.3",
-    "mongodb": "^7.1.1"
+    "mongodb": "^7.1.1",
+    "multer": "^2.1.1"
   }
 }
